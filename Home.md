@@ -1,21 +1,50 @@
 Welcome to the HelloWorld wiki!
 
+c:
 
+```
 printf("c: Hello World!");
+```
 
-echo "php: Hello World!";
+php 
 
+```
+echo "php: Hello World!"; 
 print("php: Hello World");
+```
 
+python
+
+```
 print("python: Hello,World!")
- 
-println!("rust: Hello, world!");
+```
 
+rust
+
+```
+println!("rust: Hello, world!");
+```
+
+go
+
+```
 fmt.Printf("go: Hello World!");
 
+c++
+
+```
 std::cout<<"c++: Hello World!";
+```
 
-System.out.println("java:Hello World!");
+java
 
- 
+```
+System.out.println("java: Hello World!");
+```
+
+c#
+
+```
 Console.WriteLine("c#: Hello,World!");  
+```
+
